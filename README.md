@@ -1,9 +1,9 @@
 # TP Architecture Transformer
 
-**EMSI Casablanca – 5IAD, groupe G2**
-**Réalisé par :** Aya Khalil
-**Encadrant(e) :** [Nom du professeur]
-**Date :** 26/11/2026
+- **EMSI Casablanca** – 5IAD, groupe G2
+- **Réalisé par :** Aya Khalil
+- **Encadrant(e) :** Nom de ton prof
+- **Date :** 26/11/2026
 
 ## Objectif du TP
 

@@ -2,7 +2,7 @@
 
 - **EMSI Casablanca** – 5IAD, groupe G2
 - **Réalisé par :** Aya Khalil
-- **Encadrant(e) Mohamed YOUSSFI
+- **Encadrant :** Mohamed YOUSSFI
 - **Date :** 26/11/2026
 
 ## Objectif du TP
